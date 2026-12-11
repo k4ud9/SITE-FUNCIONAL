@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Nota 10, loja de futebol (projeto escolar)">
-  <title>Nota 10 | Loja de futebol</title>
+  Nota 10 | Loja de futebol
   <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body data-pagina="catalogo">
